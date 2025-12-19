@@ -10,7 +10,6 @@ The system answers customer queries based strictly on company FAQs and escalates
 - **Retrieval-Augmented Generation (RAG)** using FAQ data
 - **Local LLM integration (Ollama)** — no paid API required
 - **FastAPI backend** with RESTful `/chat` endpoint
-- **MySQL database** for storing chat history
 - **Frontend chat UI** (HTML, CSS, JavaScript)
 - Secure configuration using `.env` files
 - Prevents hallucination by answering only from provided context
