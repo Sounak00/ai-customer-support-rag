@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env
+.venv/
+backend/venv/
+
+# OS files
+.DS_Store
+
+# Ollama
+.ollama/
+
+# Logs
+*.log
+
+# Database
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/

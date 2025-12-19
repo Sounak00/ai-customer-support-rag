@@ -1,0 +1,19 @@
+CREATE DATABASE chatbot;
+USE chatbot;
+
+CREATE TABLE users (
+  id INT AUTO_INCREMENT PRIMARY KEY
+);
+
+CREATE TABLE sessions (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  user_id INT
+);
+
+CREATE TABLE messages (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  session_id INT,
+  sender VARCHAR(20),
+  content TEXT,
+  timestamp DATETIME DEFAULT CURRENT_TIMESTAMP
+);

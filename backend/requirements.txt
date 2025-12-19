@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+pymysql
+python-dotenv
+openai
+pandas
+faiss-cpu
+sentence-transformers
