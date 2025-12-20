@@ -5,6 +5,11 @@ The system answers customer queries based strictly on company FAQs and escalates
 
 ---
 
+
+Demo Video :
+https://github.com/user-attachments/assets/0c9dd73b-4482-424e-a17a-551fb0986bca
+
+
 ##  Features
 
 - **Retrieval-Augmented Generation (RAG)** using FAQ data
